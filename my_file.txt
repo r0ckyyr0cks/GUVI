@@ -1,0 +1,2 @@
+This is content of my_file.txt
+This is content of another_file.txt
