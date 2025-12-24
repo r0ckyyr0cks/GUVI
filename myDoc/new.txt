@@ -22,3 +22,28 @@ Playwright PYTHON Automation Testing - From Zero to Expert - New
 
 
 06:19 15-10-2025
+
+
+
+
+
+echo "# SeleniumAdvanceFramework" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/r0ckyyr0cks/SeleniumAdvanceFramework.git
+git push -u origin main
+
+or
+
+git remote add origin https://github.com/r0ckyyr0cks/SeleniumAdvanceFramework.git
+git branch -M main
+git push -u origin main
+
+
+
+git remote add origin https://github.com/r0ckyyr0cks/SeleniumJavaFramework.git
+
+
+
