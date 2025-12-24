@@ -1,0 +1,16 @@
+
+Git Repo (Public): https://github.com/r0ckyyr0cks/
+Git Repo (Public): https://gitlab.com/rocky1209/guvi/
+
+Public IPv4 address
+13.233.131.36
+
+Private IPv4 addresses
+172.31.0.146
+
+Private IP DNS name (IPv4 only)
+ip-172-31-0-146.ap-south-1.compute.internal
+
+ssh-keygen -t rsa -b 4096 -C stratus.noida.pb@gmail.com
+
+

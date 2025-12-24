@@ -1,0 +1,10 @@
+run the below command in powershell:
+
+Step 1:
+powercfg /hibername /size 50
+
+Step 2:
+powercfg.exe /hibernate on
+
+NOTE: when the size is 50, the actual size allotted on hdd would be 8gb approx.
+      wehn the size is 100, the actual size allotted on hdd would be 16gb approx.

@@ -1,0 +1,19 @@
+Free API Key:
+
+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
+
+
+
+Run it now
+
+curl https://api.groq.com/openai/v1/chat/completions -s \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer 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" \
+-d '{
+"model": "meta-llama/llama-4-scout-17b-16e-instruct",
+"messages": [{
+    "role": "user",
+    "content": "Explain the importance of fast language models"
+}]
+}'
+

@@ -1,0 +1,17 @@
+Hibernate is disabled by default in Windows 10. The easiest way to enable hibernate on Windows 10 is:
+
+Press Win+X
+Select "Command Prompt (Admin)
+type 'powercfg /h on`
+There are other methods that can be found here.
+
+Share
+Improve this answer
+Follow
+answered Jul 27, 2016 at 15:15
+Keltari's user avatar
+Keltari
+75k2727 gold badges187187 silver badges241241 bronze badges
+This is the only useful answer. You may need to reboot after changing the setting. If that doesn't work, look in the registry key HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Power\HibernateEnabled and change it to 1. Reboot required after change. – 
+Jake
+ CommentedSep 10, 2024 at 3:28

@@ -1,0 +1,66 @@
+npx playwright install
+
+npm install playwright --save-dev
+
+npm install @playwright/test --save-dev
+
+npm install typescript --save-dev
+
+npx tsc --init
+
+
+
+run:
+npx playwright test --headed
+
+npx playwright test --project webkit
+
+npx playwright test --project webkit --project firefox
+
+npx playwright test --ui
+
+
+
+
+
+
+
+=========================================================
+Playwright Commands
+=========================================================
+
+#runs the e2e test 
+npx playwright test
+
+#runs the tests only on the Desktop Chrome
+npx playwright test --project=chromium
+
+#npx playwright test example
+npx playwright test example
+
+#runs the test in debug mode
+npx playwright test --debug
+
+#auto generate tests with Codegen
+npx playwright codegen
+
+=========================================================
+Playwright Installation
+=========================================================
+
+Step-1: Create a new folder and open in VS Code
+
+Step-2: Goto Terminal and run command - npm init playwright@latest
+
+Step-3: Following will be added
+			- package.json - node project management file
+			- playwright.config.js - Configuration file
+			- tests folder - basic example test
+			- tests-examples folder - detailed example tests
+			- gitignore - to be used during git commit and push
+			- playwright.yml - to be used during ci-cd pipeline (github workflows)
+			
+Step-4: Check playwright added - npm playwright -v
+
+Step-5: Check playwright command options - npx playwright -h
+
