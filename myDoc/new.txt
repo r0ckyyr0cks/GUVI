@@ -9,3 +9,16 @@ Jenkins Password: e307652e9ee1401286d606ec6ea61046
 
 
 
+optimizing-deploying-nextjs-apps.vercel.app/shop
+
+
+'apple','pineapple','guava','litchi','Butter Fruit','Jamun','Mango'
+
+
+Playwright:
+Playwright E2E Testing with AI for Beginners – Zero to Hero - New
+Playwright PYTHON Automation Testing - From Zero to Expert - New
+
+
+
+06:19 15-10-2025
