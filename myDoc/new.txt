@@ -30,7 +30,7 @@ Playwright PYTHON Automation Testing - From Zero to Expert - New
 echo "# SeleniumAdvanceFramework" >> README.md
 git init
 git add README.md
-git commit -m "first commit"
+git commit -m "commit Dec 2025"
 git branch -M main
 git remote add origin https://github.com/r0ckyyr0cks/SeleniumAdvanceFramework.git
 git push -u origin main
@@ -40,6 +40,17 @@ or
 git remote add origin https://github.com/r0ckyyr0cks/SeleniumAdvanceFramework.git
 git branch -M main
 git push -u origin main
+
+
+
+
+
+git init
+git add .
+git remote -v
+git commit -am "working files from Jan 2026" 
+git remote add origin https://github.com/r0ckyyr0cks/PlaywrightWithTypeScript.git
+git push origin master
 
 
 
