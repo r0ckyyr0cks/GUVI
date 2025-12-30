@@ -1,12 +1,19 @@
-#!usr/bin/env bash
-set -euo pipefail
+#!/bin/bash
 
-SRC_DIR="/home/ec2-user/data"
-BACKUP_DIR="/home/ec2-user/backups"
+SRC_DIR="$home/ec2-user/data"
+BACKUP_DIR="$home/ec2-user/backups"
 DATE=$(date+%F)
 
-mkdir -p "BACKUP_DIR"
+mkdir -p "$BACKUP_DIR/$DATE"
 
-tar -czf"$BACKUP_DIR/data_backup_$DATE.tar.gz" "$SRC_DIR"
+cp -r "$SRC_DIR" "$BACKUP_DIR/$DATE"
 
-echo "Backup completed: data_backup_$DATE.tar.gz"
+echo "Backup completed on $DATE"
+
+#date => gets current date
+#mkdir -p => creates folder if it doesn't exist
+#cp -r => copies directories recursively
+
+#Real-world use
+#Daily backups using cron jobs
+#Protecting important files
