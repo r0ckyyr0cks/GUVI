@@ -1,5 +1,18 @@
-#!/usr/bin/env bash
+#!/bin/bash
 
-LOG_DIR="/var/log"
+#Define log levels (error codes)
+LOG_LEVELS=("ERROR" "FATAL" "CRITICAL" "WARNING")
 
-grep -R -i -E "ERROR|FATAL|CRITICAL|WARNING" "$LOG_DIR"
+#Loop through each log file
+for log in /var/log/*.log
+do
+	echo "Processing $log"
+	
+	#Loop through each log level
+	for level in "${LOG_LEVELS[@]}"
+	do
+		if grep -q "$level" "$log"; then
+			echo " Found $level in $log"
+		fi
+	done
+done

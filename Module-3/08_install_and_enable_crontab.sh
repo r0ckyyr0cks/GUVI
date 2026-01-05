@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/bash
 
 Install cron
 sudo yum install cronie -y      # Amazon Linux / RHEL
