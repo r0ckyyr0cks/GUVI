@@ -1,0 +1,22 @@
+package helper;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+
+public class ButtonHelper extends StartWebDriver {
+	
+	public static void clickButton(String locator) {
+		WebElement ele = getElement(locator);
+		ele.click();
+		
+	}
+	
+	public static void clickLogout() {
+		driver.findElement(By.xpath("//div[@id='header']//ul[@class='links']/li[10]//a")).click();
+		try {
+			Thread.sleep(3000);
+		} catch (Exception e) {}
+
+	}
+
+}

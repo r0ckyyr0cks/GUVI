@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/Automation/!svn/ver/266/trunk/lib/svnant
+END
+ganymed.jar
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/Automation/!svn/ver/266/trunk/lib/svnant/ganymed.jar
+END
+svnClientAdapter.jar
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/Automation/!svn/ver/266/trunk/lib/svnant/svnClientAdapter.jar
+END
+svnant.jar
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/Automation/!svn/ver/266/trunk/lib/svnant/svnant.jar
+END
+jna.jar
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/Automation/!svn/ver/266/trunk/lib/svnant/jna.jar
+END
+svnjavahl.jar
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/Automation/!svn/ver/266/trunk/lib/svnant/svnjavahl.jar
+END

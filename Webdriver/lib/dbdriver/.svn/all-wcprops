@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/Automation/!svn/ver/266/trunk/lib/dbdriver
+END
+sqljdbc4.jar
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/Automation/!svn/ver/266/trunk/lib/dbdriver/sqljdbc4.jar
+END
+ojdbc6.jar
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/Automation/!svn/ver/266/trunk/lib/dbdriver/ojdbc6.jar
+END

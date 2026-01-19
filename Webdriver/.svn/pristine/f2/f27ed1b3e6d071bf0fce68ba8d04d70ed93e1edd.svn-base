@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" total="2" passed="2">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Suite" duration-ms="23446" started-at="2014-11-07T06:49:09Z" finished-at="2014-11-07T06:49:32Z">
+    <groups>
+    </groups>
+    <test name="Test - 1" duration-ms="20418" started-at="2014-11-07T06:49:09Z" finished-at="2014-11-07T06:49:29Z">
+      <class name="seleniumgrid.FirefoxTest">
+        <test-method status="PASS" signature="startSelenium()[pri:0, instance:seleniumgrid.FirefoxTest@ed42d08]" name="startSelenium" is-config="true" duration-ms="5411" started-at="2014-11-07T12:19:09Z" finished-at="2014-11-07T12:19:14Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startSelenium -->
+        <test-method status="PASS" signature="testCase()[pri:0, instance:seleniumgrid.FirefoxTest@ed42d08]" name="testCase" duration-ms="14875" started-at="2014-11-07T12:19:14Z" finished-at="2014-11-07T12:19:29Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase -->
+        <test-method status="PASS" signature="stopSelenium()[pri:0, instance:seleniumgrid.FirefoxTest@ed42d08]" name="stopSelenium" is-config="true" duration-ms="124" started-at="2014-11-07T12:19:29Z" finished-at="2014-11-07T12:19:29Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopSelenium -->
+      </class> <!-- seleniumgrid.FirefoxTest -->
+    </test> <!-- Test - 1 -->
+    <test name="Test - 2" duration-ms="23446" started-at="2014-11-07T06:49:09Z" finished-at="2014-11-07T06:49:32Z">
+      <class name="seleniumgrid.ChromeTest">
+        <test-method status="PASS" signature="startSelenium()[pri:0, instance:seleniumgrid.ChromeTest@2c96cf11]" name="startSelenium" is-config="true" duration-ms="2611" started-at="2014-11-07T12:19:09Z" finished-at="2014-11-07T12:19:11Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startSelenium -->
+        <test-method status="PASS" signature="testCase()[pri:0, instance:seleniumgrid.ChromeTest@2c96cf11]" name="testCase" duration-ms="17920" started-at="2014-11-07T12:19:11Z" finished-at="2014-11-07T12:19:29Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase -->
+        <test-method status="PASS" signature="stopSelenium()[pri:0, instance:seleniumgrid.ChromeTest@2c96cf11]" name="stopSelenium" is-config="true" duration-ms="2907" started-at="2014-11-07T12:19:29Z" finished-at="2014-11-07T12:19:32Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopSelenium -->
+      </class> <!-- seleniumgrid.ChromeTest -->
+    </test> <!-- Test - 2 -->
+  </suite> <!-- Suite -->
+</testng-results>

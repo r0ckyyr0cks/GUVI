@@ -1,0 +1,107 @@
+#!/bin/bash
+
+# Update system packages
+yum update -y
+
+# Install Apache HTTP Server
+yum install -y httpd
+
+# Start and enable Apache
+systemctl start httpd
+systemctl enable httpd
+
+# Create application directory
+mkdir -p /var/www/html/app
+
+# Create index.html for App
+cat <<EOF > /var/www/html/app/index.html
+<html>
+  <head>
+    <title>RR-WEB</title>
+	<style>
+        body {
+            background-color: lightgreen;
+        }
+    </style>
+  </head>
+  <body>
+    <h1><marquee behavior="scroll" direction="right" scrollamount="2">Response from App Server</marquee></h1>
+	<h2><marquee scrollamount="5">rr-demo-web</marquee></h2>
+    <p>Path: /app</p>
+  </body>
+</html>
+EOF
+
+
+=========================================
+
+
+	1  sudo yum update -y
+    2  sudo yum install httpd ruby wget -y
+    3  sudo systemctl start httpd
+    4  sudo systemctl enable httpd
+    5  cd /home/ec2-user
+    6  wget https://aws-codedeploy-ap-south-1.s3.ap-south-1.amazonaws.com/latest/install
+    7  chmod +x install
+    8  sudo ./install auto
+    9  sudo systemctl start codedeploy-agent
+   10  sudo systemctl status codedeploy-agent
+   11  history
+   12  curl localhost
+   13  history
+
+
+Username: Administrator
+Password: *CYCRnbWEOs;TkGSnn@ZMJxdEt@-5f!r
+Instance ID: i-02b4283d0887d9a12
+Pvt IP: 172.31.20.161
+Pub IP: 54.175.25.207
+
+
+
+
+======================
+codebuild
+deploy
+codepipeline
+
+========================
+
+least previlege
+
+===================
+
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo "Static site - nothing to build"
+
+artifacts:
+  files:
+    - '**/*'
+
+
+==================
+
+version: 0.0
+os: linux
+
+files:
+  - source: /
+    destination: /var/www/html
+
+hooks:
+  ApplicationStart:
+    - location: scripts/restart_apache.sh
+      timeout: 300
+      runas: root
+
+
+===================
+
+second one -appsec.yml
+
+=====================
+

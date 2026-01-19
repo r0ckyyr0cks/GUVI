@@ -1,0 +1,40 @@
+package testcase;
+
+import helper.ButtonHelper;
+import helper.LinkHelper;
+import helper.StartWebDriver;
+import helper.TextBoxHelper;
+import helper.WindowHelper;
+
+import java.io.IOException;
+
+import org.testng.annotations.Test;
+
+public class TestAdminConsole extends StartWebDriver {
+	
+	@Test
+	public void testAdmin() throws IOException, InterruptedException {
+		/*
+		WindowHelper.windowMaximize();
+		Process p = Runtime.getRuntime().exec("F:\\AutoIT Script\\Test.exe");
+		ButtonHelper.clickButton("//span[text()='Manager App']");
+		p.waitFor();*/
+		String path = TestAdminConsole.class.getClassLoader().getResource("resource/").getPath();
+		path = path.replaceAll("bin", "src");
+		LinkHelper.clickLink("File a Bug");
+		TextBoxHelper.typeInTextBox("Bugzilla_login", "rahul@bugzila.com");
+		TextBoxHelper.typeInTextBox("Bugzilla_password", "welcome");
+		ButtonHelper.clickButton("log_in");
+		ButtonHelper.clickButton("//input[@value='Add an attachment']");
+		ButtonHelper.clickButton("data");
+		Thread.sleep(5000);
+		Process p = Runtime.getRuntime().exec(path + "Upload.exe");
+		p.waitFor();
+		ButtonHelper.clickLogout();
+		
+	
+			
+		
+	}
+
+}

@@ -1,0 +1,61 @@
+8
+
+dir
+342
+https://10.150.113.50/svn/Automation/trunk/lib
+https://10.150.113.50/svn/Automation
+
+
+
+2014-11-06T13:51:00.977542Z
+333
+VisualSVN Server
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+9911f585-688d-8e4a-8688-fc69472b5096
+
+code-mapper
+dir
+
+commons-dbcp-1.4
+dir
+
+csv
+dir
+
+dbdriver
+dir
+
+dom4j-1.6.1
+dir
+
+junit
+dir
+
+poi-3.10.1
+dir
+
+selenium
+dir
+
+svnant
+dir
+
+svnkit
+dir
+
+testng
+dir
+

@@ -1,0 +1,19 @@
+package testcase;
+
+import org.openqa.selenium.By;
+import org.testng.annotations.Test;
+
+import helper.GenericHelper;
+import helper.StartWebDriver;
+
+public class TestDisplayed extends StartWebDriver {
+	
+	@Test
+	public void testCheckElement() {
+		System.out.println("Displayed : " + driver.findElement(By.linkText("Home")).isDisplayed());
+		
+		System.out.println("isElement Presetn : " + GenericHelper.isElementPresent("quicksearch_top"));
+		System.out.println("isElement Presetn : " + GenericHelper.isElementPresent("quicksearch_to_p"));
+		
+	}
+}

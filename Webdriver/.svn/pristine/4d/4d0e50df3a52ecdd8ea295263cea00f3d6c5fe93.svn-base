@@ -1,0 +1,53 @@
+package helper;
+
+import java.util.*;
+import java.sql.*;
+
+public class ConnectionPoolManager {
+
+	private static final int MAX_POLL_SIZE = 5;
+	private static Vector<Connection> connectionPool = new Vector<Connection>(MAX_POLL_SIZE);
+	private static int currentPoolSize = 0;
+	
+	public static Connection getConnection(String url,String username,String password) throws SQLException {
+		if(!connectionPool.isEmpty()){
+			if(currentPoolSize >= MAX_POLL_SIZE){
+				throw new MaxPoolSizeException("Maximum Pool Size Reached");
+			}else{
+				currentPoolSize--;
+				return connectionPool.get(0);
+			}
+			
+		}else {
+			currentPoolSize++;
+			return DriverManager.getConnection(url, username, password);
+		}
+
+	}
+	public static void addtoPool(Connection connection) {
+		if(connectionPool.isEmpty()){
+			connectionPool.add(connection);
+		}else{
+			if(currentPoolSize >= MAX_POLL_SIZE){
+				throw new MaxPoolSizeException("Maximum Pool Size Reached");
+			}else{
+				currentPoolSize++;
+				connectionPool.add(connection);
+			}
+				
+		}
+		
+	}
+}
+class MaxPoolSizeException extends RuntimeException{
+	
+	private static final long serialVersionUID = 6220725531469587588L;
+
+	public MaxPoolSizeException(String msg) {
+		super(msg);
+	}
+}
+	
+	
+
+

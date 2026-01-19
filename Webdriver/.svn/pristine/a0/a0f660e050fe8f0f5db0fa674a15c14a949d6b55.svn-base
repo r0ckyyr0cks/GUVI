@@ -1,0 +1,12 @@
+url=http://localhost:5001/
+browser=chrome
+Username=abc
+Password=pass
+ElementWait=3
+PageLoadWait=30
+
+#-------Sql Data Base Details
+DbName=BetaBuild
+DbUserName=sa
+DbPassword=admin1234#
+DbHost=10.150.113.50

@@ -1,0 +1,41 @@
+8
+
+dir
+342
+https://10.150.113.50/svn/Automation/trunk/lib/testng
+https://10.150.113.50/svn/Automation
+
+
+
+2014-11-03T13:37:50.990568Z
+266
+admin1
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+9911f585-688d-8e4a-8688-fc69472b5096
+
+testng-6.8.jar
+file
+
+
+
+
+2014-11-06T15:46:03.450000Z
+d776c5c3588d62013a0400a758b947fc
+2014-11-03T13:37:50.990568Z
+266
+admin1
+has-props
+

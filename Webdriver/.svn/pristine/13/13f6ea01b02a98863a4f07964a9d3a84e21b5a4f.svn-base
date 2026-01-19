@@ -1,0 +1,6 @@
+url=http://localhost:5001/
+browser=chrome
+Username=abc
+Password=pass
+ElementWait=3
+PageLoadWait=30

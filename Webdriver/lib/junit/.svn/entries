@@ -1,0 +1,41 @@
+8
+
+dir
+342
+https://10.150.113.50/svn/Automation/trunk/lib/junit
+https://10.150.113.50/svn/Automation
+
+
+
+2014-11-03T13:37:50.990568Z
+266
+admin1
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+9911f585-688d-8e4a-8688-fc69472b5096
+
+junit-4.10.jar
+file
+
+
+
+
+2014-11-06T15:46:58.752000Z
+68380001b88006ebe49be50cef5bb23a
+2014-11-03T13:37:50.990568Z
+266
+admin1
+has-props
+

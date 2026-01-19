@@ -1,0 +1,23 @@
+package testcase;
+
+import helper.GenericHelper;
+import helper.LinkHelper;
+import helper.StartWebDriver;
+
+import org.testng.annotations.Test;
+
+public class TestScript extends StartWebDriver {
+	
+	@Test
+	public void testCaseScript() {
+		LinkHelper.clickLink("File");
+		
+		GenericHelper.executeScript("document.getElementById('Bugzilla_login').value='rahul@bugzila.com'");
+		GenericHelper.executeScript("document.getElementById('Bugzilla_password').value='welcome'");
+		GenericHelper.executeScript("document.getElementById('Bugzilla_restrictlogin').click()");
+		GenericHelper.executeScript("document.getElementById('log_in').click()");
+		GenericHelper.executeScript("window.scrollTo(100,1000)");
+		
+	}
+
+}
